@@ -17,7 +17,7 @@ The current GPU rebuild preserves the core ideas of the original CPU research pr
 - Hebbian / Anti-Hebbian potential accumulation
 - neuron-level memory statistics and nonlinear learning-rate recovery
 - review-based readout reinforcement
-- optional dataset-based initialization
+- dataset-based initialization (default; random initialization remains available)
 
 This repository focuses on the single-target GPU baseline of DCNet and serves as the main codebase for scalable training, controlled experiments, and future continual-learning extensions.
 
@@ -36,7 +36,7 @@ This repository focuses on the single-target GPU baseline of DCNet and serves as
 - Hebbian / Anti-Hebbian organization with organize-cycle updates
 - Per-neuron learning-rate protection and nonlinear recovery based on memory statistics
 - Optional review-based readout training for replay-style reinforcement
-- Optional dataset-based initialization for structure-aware early representation shaping
+- Dataset-based initialization (default) for structure-aware early representation shaping
 - GPU-oriented mini-batch training and evaluation pipeline
 
 ## Installation
